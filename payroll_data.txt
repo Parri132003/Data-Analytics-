@@ -1,0 +1,21 @@
+{
+    "departments": [
+        "HR",
+        "IT",
+        "Finance",
+        "Sales",
+        "hr"
+    ],
+    "employees": [
+        {
+            "emp_id": "101",
+            "name": "samitha",
+            "department": "IT",
+            "role": "finance",
+            "basic_salary": 55000.0,
+            "working_days": 26,
+            "attendance": 26,
+            "bonus": 0.0
+        }
+    ]
+}

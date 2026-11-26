@@ -1,0 +1,12 @@
+pen,50
+notebook,25
+bag,10
+pen,50
+notebook,25
+bag,10
+Pen,50
+notebook,25
+bag,10
+pen,50
+notebook,25
+bag,10
